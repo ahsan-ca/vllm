@@ -200,3 +200,5 @@ fptr_t open_mem_handle(torch::stable::Tensor& mem_handle) {
 void free_shared_buffer(fptr_t buffer) {
   STD_CUDA_CHECK(cudaFree(reinterpret_cast<void*>(buffer)));
 }
+
+// Test edit for vllm-project/ci-infra#950, vllm#69685 and vllm#71085.
